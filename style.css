@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url(./asset/images/house.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 35rem;
+  height: 30rem;
+}
+
+.header {
+  background-color: black;
+  padding: 0.6rem 0.5rem;
+  width: 80%;
+  margin: 20px auto;
+  border-radius: 0.5rem;
+  border: 0.13rem solid white;
+}
+
+h1 {
+  font-family: "Poppings", sans-serif;
+  text-align: center;
+}
+
+.main-content {
+  background-color: white;
+  color: black;
+  margin-top: 0.5rem;
+  padding: 1.3rem;
+  text-align: center;
+  border-radius: 0.5rem;
+}
+
+.text-area {
+  margin-top: 1rem;
+}
+
+span {
+  font-size: 1.4rem;
+  font-family: "Teachers", sans-serif;
+  line-height: 2rem;
+  text-align: center;
+}
+
+.author {
+  margin-top: 1.3rem;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  color: red;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.4rem 1rem;
+  font-size: 1.4rem;
+  border: 0;
+  background-color: seagreen;
+  color: white;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+button:active {
+  background-color: midnightblue;
+}
+
+@media screen and (min-width: 320px) and (max-width: 480px) {
+  .container {
+    width: 22rem;
+    height: 20rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  span {
+    font-size: 1rem;
+  }
+
+  .author {
+    font-size: 1rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 650px) {
+  .container {
+    width: 27rem;
+    height: 22rem;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  span {
+    font-size: 1.15rem;
+  }
+
+  .author {
+    font-size: 1.15rem;
+  }
+
+  button {
+    font-size: 1.1rem;
+  }
+}
+
+@media screen and (min-width: 651px) and (max-width: 913px) {
+  .container {
+    width: 32rem;
+    height: 25rem;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  span {
+    font-size: 1.25rem;
+  }
+
+  .author {
+    font-size: 1.25rem;
+  }
+
+  button {
+    font-size: 1.5rem;
+  }
+}
